@@ -5,9 +5,9 @@
   "main": "src/index.js",
   "type": "module",
   "scripts": {
-    "start": "node .",
+    "start": "node init && node .",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "nodemon src/index.js"
+    "dev": "node init && nodemon src/index.js"
   },
   "author": "",
   "license": "ISC",

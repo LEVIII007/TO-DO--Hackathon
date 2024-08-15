@@ -8,10 +8,8 @@ build/
 dist/
 
 # Environment variables
-.env
 
 # IDE files
-.vscode/
 .idea/
 
 # Logs
@@ -31,3 +29,4 @@ public/
 # Miscellaneous
 .DS_Store
 Thumbs.db
+config.bat
